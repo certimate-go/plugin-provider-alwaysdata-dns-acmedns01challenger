@@ -1,0 +1,7 @@
+{
+  "plugin.alwaysdata-dns.name": "Alwaysdata",
+  "plugin.alwaysdata-dns.description": "通过 Alwaysdata 完成 ACME DNS-01 验证。",
+  "plugin.alwaysdata-dns.access.apiKey": "API 密钥",
+  "plugin.alwaysdata-dns.config.account": "账户",
+  "plugin.alwaysdata-dns.config.httpTimeout": "HTTP 超时"
+}

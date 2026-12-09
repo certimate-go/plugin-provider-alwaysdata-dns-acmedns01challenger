@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "alwaysdata-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.alwaysdata-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

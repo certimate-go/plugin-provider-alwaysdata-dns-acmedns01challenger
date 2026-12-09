@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "alwaysdata-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "account",
+        "valueType": "text",
+        "labelKey": "plugin.alwaysdata-dns.config.account"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.alwaysdata-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

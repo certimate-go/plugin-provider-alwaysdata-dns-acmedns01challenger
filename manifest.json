@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "alwaysdata-dns",
+  "access_provider_type": "alwaysdata-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "alwaysdata-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.alwaysdata-dns.name",
+  "description": "ACME DNS-01 via Alwaysdata."
+}
